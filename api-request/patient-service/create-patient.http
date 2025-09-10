@@ -1,0 +1,14 @@
+### POST request to create a patient entity
+POST http://localhost:5050/patients
+Content-Type: application/json
+
+{
+    "firstName":"Sangres",
+    "lastName":"Fernandez Agudo",
+    "email":"test@example.com",
+    "address": "Third Street number 1",
+    "birthDate": "2000-01-01",
+    "registrationDate": "2025-09-10"
+}
+
+###
